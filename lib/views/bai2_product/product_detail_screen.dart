@@ -8,7 +8,7 @@ class ProductDetailScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("Product Detail")),
+      appBar: AppBar(title: Text("Product Detail - 6451071039")),
       body: FutureBuilder<Product>(
         future: controller.getProduct(),
         builder: (context, snapshot) {
